@@ -18,10 +18,10 @@ const entries: Entry[] = [
     startDate: "May 2026",
     endDate: "Present",
     description: [
-      "Delivered 3-tier RBAC for the NSP License Manager, implementing read/write/execute permission gating and RFC 9457 error handling in NSP, deployed at 1,000+ network operators",
-      "Built a reusable Incident Feed component (list, grouping, filtering) in the shared React library and A2UI catalog, standardizing incident triage UI for the AIOps Command Center",
-      "Shipped streaming-chat UX for LLM responses in the AI GUI, including a Stop control in the composer and in-chat deep links to widgets, and fixed card/chart layout issues",
-      "Upgraded 7 shared UI libraries from Node 22 to 24 and published native arm64/amd64 Cypress images, removing emulation for Apple Silicon and CI and cutting local image-build time by 80%",
+      "Replaced the legacy Java Settings service with a Node.js/Express API and React/TypeScript UI, implementing admin RBAC, Keycloak SMTP sync, Kubernetes NetworkPolicies, and Playwright lab E2E tests",
+      "Cut the NSP shell production entry bundle by 51% (8.9 MB → 4.4 MB) via on-demand area/view code-splitting, and parallelized Turborepo CI across 20 shared UI libraries, cutting cold runs by 31%",
+      "Delivered 3-tier RBAC (read/write/execute) and RFC 9457 error handling for License Manager, and shipped streaming LLM chat UX in the AI GUI with a composer Stop control and widget deep links",
+      "Resolved 8 WCAG accessibility gaps across shared React UI libraries (ARIA grid navigation, focus tokens, table/tooltip semantics) and authored a custom ESLint rule enforcing icon accessibility",
     ],
   },
   {
@@ -41,7 +41,7 @@ const entries: Entry[] = [
     startDate: "Oct 2025",
     endDate: "Apr 2026",
     description: [
-      "Led a 5-person team building a Next.js membership platform for a 200+ member nonprofit, owning architecture decisions and code review, and implemented Better Auth/Prisma auth with Stripe checkout via Strapi/GraphQL",
+      "Led a 5-person team building a Next.js membership platform for a 200+ member nonprofit, owning architecture decisions and code review; implemented auth (Better Auth/Prisma) and Stripe checkout via Strapi/GraphQL",
       "Migrated Prisma Postgres to Supabase with connection pooling, co-locating data with Canadian users to cut query latency and fix dev-server connection exhaustion",
     ],
   },
@@ -70,7 +70,7 @@ const entries: Entry[] = [
     startDate: "Jan 2024",
     endDate: "Apr 2024",
     description: [
-      "Contributed to the Security Clearance application in ServiceNow, implementing requirements from House Accreditation and cutting client-side defects by 50% with the Automated Test Framework",
+      "Contributed to the Security Clearance application in ServiceNow, implementing requirements from House Accreditation/CSIS and cutting client-side defects by 50% with the Automated Test Framework",
     ],
   },
 ];
