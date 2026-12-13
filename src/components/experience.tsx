@@ -70,7 +70,7 @@ const entries: Entry[] = [
     startDate: "Jan 2024",
     endDate: "Apr 2024",
     description: [
-      "Contributed to the Security Clearance application in ServiceNow, implementing requirements from House Accreditation/CSIS and cutting client-side defects by 50% with the Automated Test Framework",
+      "Contributed to the Security Clearance application in ServiceNow, implementing requirements from House Accreditation and cutting client-side defects by 50% with the Automated Test Framework",
     ],
   },
 ];
