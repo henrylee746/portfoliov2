@@ -11,6 +11,22 @@ interface ProjectEntry {
 
 const projects: ProjectEntry[] = [
   {
+    name: "ottawamcp",
+    description:
+      "Open-source MCP server giving AI assistants 10 tools over OC Transpo/STO timetables, live buses, and trip planning, plus GTFS-RT delay history; published to npm, hosted on Fly.io with CI/CD. Wrote a 36-question eval (3 runs per model): accuracy rose from 13% to 98% with the server.",
+    tags: [
+      "TypeScript",
+      "Node.js",
+      "MCP",
+      "SQLite",
+      "GTFS-RT",
+      "Next.js",
+      "Fly.io",
+    ],
+    liveUrl: "https://ottawa-trip-planner.fly.dev",
+    githubUrl: "https://github.com/henrylee746/ottawamcp",
+  },
+  {
     name: "JOCA - Community Website (CUBlueprint)",
     description:
       "Community website for the Jamaican Ottawa Community Association. Includes member registration, elections voting, and recurring billing via Stripe.",
@@ -26,18 +42,10 @@ const projects: ProjectEntry[] = [
     githubUrl: "https://github.com/Carleton-Blueprint/JOCA",
   },
   {
-    name: "Fitness Club",
-    description:
-      "Normalized PostgreSQL schema with 12 entities, composite indexes, cascade deletes, and a database view for member metrics through Prisma. Core Web Vitals under 1.9s LCP and 16ms INP using server components.",
-    tags: ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "GCP", "Vercel"],
-    liveUrl: "https://www.fitnessmgmt.tech/",
-    githubUrl: "https://github.com/henrylee746/fitness-mgmt",
-  },
-  {
     name: "Jenkins Contributor Spotlight",
     description:
-      "Four merged pull requests to the Jenkins Contributor Spotlight open-source app.",
-    tags: ["React", "JavaScript"],
+      "Four merged pull requests to the Jenkins Contributor Spotlight open-source app, focused on profile UI.",
+    tags: ["React", "Open Source"],
     githubUrl: "https://github.com/jenkins-infra/contributor-spotlight",
   },
 ];
